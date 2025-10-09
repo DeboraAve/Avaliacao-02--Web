@@ -1,0 +1,98 @@
+[
+    {
+        "id": "9461a01a-785d-4b5b-9484-2dd440dea7dd",
+        "alunoId": "A812",
+        "descricao": "Perdi um(a) mochila marrom no campus",
+        "imagem": "file://c:\\Users\\Débora\\OneDrive\\Área de Trabalho\\N2 - Sistemas Web\\Avaliacao-02--Web\\data\\s3_bucket\\576d651fe21c4a118a3e37218e98aefa.png",
+        "status": "PENDENTE",
+        "createdAt": "2025-10-08T19:10:08.573818Z"
+    },
+    {
+        "id": "1ac5f56a-b80e-45df-a4a7-ccbb34bc5ff5",
+        "alunoId": "A950",
+        "descricao": "Perdi um(a) mochila magenta no campus",
+        "imagem": "file://c:\\Users\\Débora\\OneDrive\\Área de Trabalho\\N2 - Sistemas Web\\Avaliacao-02--Web\\data\\s3_bucket\\95f6f3dadd634971999ba689514bd2db.png",
+        "status": "PENDENTE",
+        "createdAt": "2025-10-08T19:10:08.589902Z"
+    },
+    {
+        "id": "41cb939c-932a-4184-9dbb-7219f916c1f4",
+        "alunoId": "A217",
+        "descricao": "Perdi um(a) chave ciano no campus",
+        "imagem": "file://c:\\Users\\Débora\\OneDrive\\Área de Trabalho\\N2 - Sistemas Web\\Avaliacao-02--Web\\data\\s3_bucket\\a77785a70ce7480cbfcd164e1d1b3392.png",
+        "status": "PENDENTE",
+        "createdAt": "2025-10-08T19:10:08.612075Z"
+    },
+    {
+        "id": "4dfd719c-e810-4c4b-9072-cf0911a5d78b",
+        "alunoId": "A607",
+        "descricao": "Perdi um(a) mochila violeta no campus",
+        "imagem": "file://c:\\Users\\Débora\\OneDrive\\Área de Trabalho\\N2 - Sistemas Web\\Avaliacao-02--Web\\data\\s3_bucket\\ae4c8e59f4964c90a72eea3a98440e3a.png",
+        "status": "PENDENTE",
+        "createdAt": "2025-10-08T19:10:08.629157Z"
+    },
+    {
+        "id": "9de77670-c64c-446d-ba21-b95e575000d1",
+        "alunoId": "A833",
+        "descricao": "Perdi um(a) mochila salmon no campus",
+        "imagem": "file://c:\\Users\\Débora\\OneDrive\\Área de Trabalho\\N2 - Sistemas Web\\Avaliacao-02--Web\\data\\s3_bucket\\936c17368623443490700bd55c50c12c.png",
+        "status": "PENDENTE",
+        "createdAt": "2025-10-08T19:10:08.649501Z"
+    },
+    {
+        "id": "11df2481-9f69-42fe-8ce9-74e52272636d",
+        "alunoId": "A203",
+        "descricao": "Perdi minha carteira marrom de couro",
+        "imagem": "sem_imagem.png",
+        "status": "PENDENTE",
+        "createdAt": "2025-10-08T19:10:08.664102Z"
+    },
+    {
+        "id": "e31c58e2-1a8c-448c-af5e-0f73fa0feeee",
+        "alunoId": "A208",
+        "descricao": "Chave de casa com chaveiro vermelho",
+        "imagem": "sem_imagem.png",
+        "status": "PENDENTE",
+        "createdAt": "2025-10-08T19:10:08.679532Z"
+    },
+    {
+        "id": "35bbd4a5-4134-48c3-b98b-c614ae82c01a",
+        "alunoId": "A362",
+        "descricao": "Perdi um(a) celular amarelo(a) no campus",
+        "imagem": "file://c:\\Users\\Débora\\OneDrive\\Área de Trabalho\\N2 - Sistemas Web\\Avaliacao-02--Web\\data\\s3_bucket\\4e761c609eeb4aed9324caa7cf42eb64.png",
+        "status": "PENDENTE",
+        "createdAt": "2025-10-09T00:08:37.169888Z"
+    },
+    {
+        "id": "b740149c-ede5-49d6-91eb-867bbdf02c12",
+        "alunoId": "A970",
+        "descricao": "Perdi um(a) carteira azul no campus",
+        "imagem": "file://c:\\Users\\Débora\\OneDrive\\Área de Trabalho\\N2 - Sistemas Web\\Avaliacao-02--Web\\data\\s3_bucket\\60077995c4564cd7909a584fbbb3a7bf.png",
+        "status": "PENDENTE",
+        "createdAt": "2025-10-09T00:08:37.197259Z"
+    },
+    {
+        "id": "2c4210b6-0e0e-436b-a76a-a4ccbfe1f7ce",
+        "alunoId": "A635",
+        "descricao": "Perdi um(a) chave amarelo(a) no campus",
+        "imagem": "file://c:\\Users\\Débora\\OneDrive\\Área de Trabalho\\N2 - Sistemas Web\\Avaliacao-02--Web\\data\\s3_bucket\\0627a8a9f854478281b1c49b8cac66b7.png",
+        "status": "PENDENTE",
+        "createdAt": "2025-10-09T00:08:37.229727Z"
+    },
+    {
+        "id": "946ba38c-2d78-4dda-bffe-d15fff4b3d9a",
+        "alunoId": "A752",
+        "descricao": "Perdi um(a) caderno magenta no campus",
+        "imagem": "file://c:\\Users\\Débora\\OneDrive\\Área de Trabalho\\N2 - Sistemas Web\\Avaliacao-02--Web\\data\\s3_bucket\\f6420ca80f61403b874f179eb175a2ee.png",
+        "status": "PENDENTE",
+        "createdAt": "2025-10-09T00:08:37.261222Z"
+    },
+    {
+        "id": "c353b21f-cfde-4f12-a4e7-b64dbae8d75f",
+        "alunoId": "A376",
+        "descricao": "Perdi um(a) mochila amarelo(a) no campus",
+        "imagem": "file://c:\\Users\\Débora\\OneDrive\\Área de Trabalho\\N2 - Sistemas Web\\Avaliacao-02--Web\\data\\s3_bucket\\0113ca275ba84826b11eabbfe6d7d3e9.png",
+        "status": "PENDENTE",
+        "createdAt": "2025-10-09T00:08:37.295568Z"
+    }
+]
