@@ -1,0 +1,17 @@
+[
+    {
+        "id": "uuid1",
+        "descricao": "carteira marrom de couro",
+        "imagem": "file://caminho/da/imagem.png",
+        "status": "ACHADO",
+        "createdAt": "2025-10-08T12:00:00Z"
+    },
+    {
+        "id": "uuid2",
+        "descricao": "chave de casa com chaveiro vermelho",
+        "imagem": "file://caminho/da/imagem.png",
+        "status": "ACHADO",
+        "createdAt": "2025-10-08T12:05:00Z"
+    }
+]
+
