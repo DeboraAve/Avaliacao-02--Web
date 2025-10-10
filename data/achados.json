@@ -12,6 +12,66 @@
         "imagem": "file://caminho/da/imagem.png",
         "status": "ACHADO",
         "createdAt": "2025-10-08T12:05:00Z"
+    },
+    {
+        "id": "b5e64543-be2b-4286-b5ff-f566709e1814",
+        "local": "campus",
+        "descricao": "Chave branca encontrada no campus",
+        "imagem": "file://c:\\Users\\Débora\\OneDrive\\Área de Trabalho\\N2 - Sistemas Web\\Avaliacao-02--Web\\data\\s3_bucket\\b536e05ebc12459d9eec56fb78abb038.png",
+        "status": "EM_ANALISE",
+        "createdAt": "2025-10-10T18:29:28.002537Z"
+    },
+    {
+        "id": "3d565ee1-23b8-4549-96fa-d056dd387c26",
+        "local": "campus",
+        "descricao": "Celular rosa encontrada no campus",
+        "imagem": "file://c:\\Users\\Débora\\OneDrive\\Área de Trabalho\\N2 - Sistemas Web\\Avaliacao-02--Web\\data\\s3_bucket\\cbe47e02549e43e39d3311a670408842.png",
+        "status": "EM_ANALISE",
+        "createdAt": "2025-10-10T18:29:28.010445Z"
+    },
+    {
+        "id": "af7a2808-18d8-42fc-806e-ccbbc0d7b058",
+        "local": "campus",
+        "descricao": "Caderno verde encontrada no campus",
+        "imagem": "file://c:\\Users\\Débora\\OneDrive\\Área de Trabalho\\N2 - Sistemas Web\\Avaliacao-02--Web\\data\\s3_bucket\\c29f6055fb144947847e0fbde646be67.png",
+        "status": "EM_ANALISE",
+        "createdAt": "2025-10-10T18:29:28.038041Z"
+    },
+    {
+        "id": "64f1b0af-f8d7-4752-88ad-45a85c8afe3b",
+        "local": "campus",
+        "descricao": "Carteira preta encontrada no campus",
+        "imagem": "file://c:\\Users\\Débora\\OneDrive\\Área de Trabalho\\N2 - Sistemas Web\\Avaliacao-02--Web\\data\\s3_bucket\\0725b3beac70466bbce5891caa980765.png",
+        "status": "EM_ANALISE",
+        "createdAt": "2025-10-10T18:29:28.067981Z"
+    },
+    {
+        "id": "c2f7d128-54c3-4859-9627-dd0bf11f37ae",
+        "local": "campus",
+        "descricao": "Caderno laranja encontrada no campus",
+        "imagem": "file://c:\\Users\\Débora\\OneDrive\\Área de Trabalho\\N2 - Sistemas Web\\Avaliacao-02--Web\\data\\s3_bucket\\ad0ed22c292142f5ac152b6f99ea01a0.png",
+        "status": "EM_ANALISE",
+        "createdAt": "2025-10-10T18:29:28.105299Z"
+    },
+    {
+        "id": "84b24d70-04f8-4c6c-8f55-1463ab77b7db",
+        "descricao": "caderno purple encontrada na biblioteca",
+        "imagem": "file://c:\\Users\\Débora\\OneDrive\\Área de Trabalho\\N2 - Sistemas Web\\Avaliacao-02--Web\\data\\s3_bucket\\fcfdac25c583458f9c309f6a1555ea42.png",
+        "status": "PENDENTE",
+        "createdAt": "2025-10-10T19:06:58.156186Z"
+    },
+    {
+        "id": "996ee3d6-0644-4147-ac54-67e43d9cd83c",
+        "descricao": "celular gray encontrada na biblioteca",
+        "imagem": "file://c:\\Users\\Débora\\OneDrive\\Área de Trabalho\\N2 - Sistemas Web\\Avaliacao-02--Web\\data\\s3_bucket\\99d2497ed7364641bf8a08c92ebd62f7.png",
+        "status": "PENDENTE",
+        "createdAt": "2025-10-10T19:06:58.161658Z"
+    },
+    {
+        "id": "cfb481e6-afae-46e9-9b9f-018e7ddb3659",
+        "descricao": "mochila green encontrada na biblioteca",
+        "imagem": "file://c:\\Users\\Débora\\OneDrive\\Área de Trabalho\\N2 - Sistemas Web\\Avaliacao-02--Web\\data\\s3_bucket\\7103c909f56d43c698e62e49c3f1f74f.png",
+        "status": "PENDENTE",
+        "createdAt": "2025-10-10T19:06:58.167439Z"
     }
 ]
-
