@@ -94,5 +94,29 @@
         "imagem": "file://c:\\Users\\Débora\\OneDrive\\Área de Trabalho\\N2 - Sistemas Web\\Avaliacao-02--Web\\data\\s3_bucket\\0113ca275ba84826b11eabbfe6d7d3e9.png",
         "status": "PENDENTE",
         "createdAt": "2025-10-09T00:08:37.295568Z"
+    },
+    {
+        "id": "ca69a1b2-a704-4894-959b-72daac5d4d2d",
+        "alunoId": "A196",
+        "descricao": "Perdi um(a) carteira gray no campus",
+        "imagem": "file://c:\\Users\\Débora\\OneDrive\\Área de Trabalho\\N2 - Sistemas Web\\Avaliacao-02--Web\\data\\s3_bucket\\05d59e77d5b240a0b8c2dffd6cfa774b.png",
+        "status": "PENDENTE",
+        "createdAt": "2025-10-10T19:06:51.345015Z"
+    },
+    {
+        "id": "493cdf76-4c80-4d66-8f45-c8a3b83b21c9",
+        "alunoId": "A168",
+        "descricao": "Perdi um(a) mochila red no campus",
+        "imagem": "file://c:\\Users\\Débora\\OneDrive\\Área de Trabalho\\N2 - Sistemas Web\\Avaliacao-02--Web\\data\\s3_bucket\\53a0b285fc714404bc88e8a666e1a2ea.png",
+        "status": "PENDENTE",
+        "createdAt": "2025-10-10T19:06:51.350372Z"
+    },
+    {
+        "id": "58a09b1f-30ed-4411-91ba-e059ca95524b",
+        "alunoId": "A408",
+        "descricao": "Perdi um(a) mochila purple no campus",
+        "imagem": "file://c:\\Users\\Débora\\OneDrive\\Área de Trabalho\\N2 - Sistemas Web\\Avaliacao-02--Web\\data\\s3_bucket\\2aeb9321934744c7b9e6afceed9ec1be.png",
+        "status": "PENDENTE",
+        "createdAt": "2025-10-10T19:06:51.354922Z"
     }
 ]
